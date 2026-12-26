@@ -7,3 +7,7 @@ Thumbs.db
 
 # 课程视频与字幕仅保存在本地
 /课程视频/
+
+# Secrets & keys
+*.pem
+*.key
